@@ -1,0 +1,249 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+:root {
+    --neutral-900: hsl(0, 0%, 7%);
+    --neutral-800: hsl(0, 0%, 15%);
+    --neutral-500: hsl(240, 3%, 46%);
+    --neutral-400: hsl(240, 1%, 59%);
+    --neutral-0: hsl(0, 0%, 100%);
+    --blue-600: hsl(214, 100%, 55%);
+    --blue-400: hsl(210, 100%, 65%);
+    --red-500: hsl(354, 63%, 57%);
+    --green-500: hsl(140, 63%, 57%);
+    --yellow-400: hsl(49, 85%, 70%);
+}
+
+body {
+    background-color: var(--neutral-900);
+    overflow: hidden;
+}
+
+@font-face {
+    font-family: "Sora";
+    src: url(./assets/fonts/Sora/Sora-VariableFont_wght.ttf) format(ttf);
+    font-weight: 100 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+.container {
+    max-width: 90%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    font-family: Sora, sans-serif;
+    margin: 40px auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-block-end: 45px;
+}
+
+hr {
+    border: none;
+    background-color: var(--neutral-800);
+    height: 1px;
+    margin: 10px 0 20px 0;
+}
+
+p {
+    color: var(--neutral-400)
+}
+
+.logo {
+    width: fit-content;
+}
+
+.mobile-logo {
+    display: none;
+}
+
+.pb-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.test-stats {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+#wpm,
+#accuracy {
+    border-right: 1px solid var(--neutral-800);
+    padding-inline-end: 20px;
+}
+
+.stats,
+.pb-wpm {
+    color: var(--neutral-0);
+}
+
+.stats {
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.preference-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.preference-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 23px;
+    padding: 10px;
+    border-radius: 5px;
+    background: transparent;
+    border: 1px solid var(--neutral-400);
+    cursor: pointer;
+    color: var(--neutral-0);
+}
+
+.preference-btn:hover {
+    color: var(--blue-600);
+    border: 1px solid var(--blue-600);
+}
+
+#difficulty {
+    border-right: 1px solid var(--neutral-800);
+    padding-inline-end: 15px;
+}
+
+#difficulty button:focus-visible {
+    outline: 1px solid var(--blue-400);
+    outline-offset: 2px;
+}
+
+#mode button:focus-visible {
+    color: var(--blue-400);
+    outline: 1px solid var(--blue-400);
+    outline-offset: 2px;
+    border: 1px solid var(--blue-400);
+}
+
+main {
+    position: relative;
+}
+
+.test-text {
+    padding: 5px;
+}
+
+#test-text {
+    font-size: 38px;
+    opacity: 1;
+    transition: opacity 0.3s ease, filter 0.7s ease;
+}
+
+#test-text.locked {
+    filter: blur(5px);
+    user-select: none;
+    opacity: 0.5;
+}
+
+.null-state {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: 0 0 0 0.2;
+    border: none;
+}
+
+.null-state * {
+    color: var(--neutral-0);
+}
+
+.null-state.open {
+    display: none;
+}
+
+.start-btn {
+    background-color: var(--blue-600);
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    height: 35px;
+    display: flex;
+    align-items: center;
+}
+
+.start-btn:hover {
+    background-color: var(--blue-400);
+}
+
+.start-btn:focus-visible {
+    outline: 1px solid var(--blue-600);
+    outline-offset: 2px;
+}
+
+#hr2 {
+    margin-block-start: 70px;
+}
+
+.restart-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px;
+    gap: 8px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    color: var(--neutral-0);
+    background-color: var(--neutral-800);
+    margin: auto;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.restart-btn:hover{
+    background-color: var(--neutral-500);
+}
+
+#restart-icon.spin {
+    animation: spin 0.5s ease-in-out 1;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(-360deg);
+    }
+}

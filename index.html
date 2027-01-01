@@ -1,57 +1,107 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Typing Speed Test</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/logo-small.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Overpass:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sora:wght@100..800&display=swap"
+      rel="stylesheet" />
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
-</head>
-<body>
+    <title>Typing Speed Test</title>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="logo">
+          <img src="./assets/images/logo-large.svg" alt="hero-logo-desktop" id="desktop-logo" />
+          <img src="./assets/images/logo-small.svg" alt="hero-logo-mobile" class="mobile-logo" />
+        </div>
 
-  Personal best: <!-- PB --> WPM
+        <div class="pb-container">
+          <img src="./assets/images/icon-personal-best.svg" alt="personal best icon" />
 
-  WPM: <!-- WPM -->
-  Accuracy: <!-- Accuracy -->
-  Time: <!-- Time -->
+          <p>
+            <span id="personal">Personal</span> best:
+            <span id="personal-best" class="pb-wpm">92</span> <span class="pb-wpm"> WPM</span>
+          </p>
+        </div>
+      </header>
+      <nav>
+        <div class="test-stats">
+          <div>
+            <p>WPM:&nbsp;&nbsp;<span id="wpm" class="stats">0</span></p>
+          </div>
+          <div>
+            <p>Accuracy:&nbsp;&nbsp;<span id="accuracy" class="stats">100%</span></p>
+          </div>
+          <div>
+            <p>Time:&nbsp;&nbsp;<span id="time" class="stats">0.60</span></p>
+          </div>
+        </div>
+        <div class="preference-container">
+          <div id="difficulty">
+            <p>
+              Difficulty:&nbsp;&nbsp;
+              <button type="button" id="easy" class="preference-btn">Easy</button>
+              <button type="button" id="medium" class="preference-btn">Medium</button>
+              <button type="button" id="hard" class="preference-btn">Hard</button>
+            </p>
+          </div>
+          <div id="mode">
+            <p>
+              Mode:&nbsp;&nbsp;
+              <button type="button" id="timed" class="preference-btn">Timed (60s)</button>
+              <button type="button" id="passage" class="preference-btn">Passage</button>
+            </p>
+          </div>
+        </div>
+      </nav>
+      <hr />
+      <main>
+        <div class="test-text">
+          <p id="test-text">
+            The archaeological expedition unearthed artifacts that complicated prevailing theories
+            about Bronze Age trade networks. Obsidian from Anatolia, lapis lazuli from Afghanistan,
+            and amber from the Baltic—all discovered in a single Mycenaean tomb—suggested commercial
+            connections far more extensive than previously hypothesized. \"We've underestimated
+            ancient peoples' navigational capabilities and their appetite for luxury goods,\" the
+            lead researcher observed. \"Globalization isn't as modern as we assume.
+          </p>
+        </div>
 
-  Difficulty:
-  Easy
-  Medium
-  Hard
+        <div class="null-state" id="null-state">
+          <button type="button" id="start-btn" class="start-btn">Start Typing Test</button>
+          <p>Or click the text and start typing</p>
+        </div>
 
-  Mode:
-  Timed (60s)
-  Passage
+        <div class="restart" id="restart" hidden>
+          <hr id="hr2" />
+          <button type="button" id="restart-btn" class="restart-btn">
+            Restart Test <img src="./assets/images/icon-restart.svg" alt="" id="restart-icon" />
+          </button>
+        </div>
+      </main>
+    </div>
 
-  <!-- Passage -->
+    <!-- Test Complete Start -->
 
-  Start Typing Test
-  Or click the text and start typing
+    Test Complete! Solid run. Keep pushing to beat your high score. WPM:
+    <!-- WPM -->
+    Accuracy:
+    <!-- Accuracy -->
+    Characters:
+    <!-- Correct/Incorrect -->
 
-  <!-- Test Complete Start -->
+    Go Again
 
-  Test Complete!
-  Solid run. Keep pushing to beat your high score.
+    <!-- Test Complete End -->
 
-  WPM: <!-- WPM -->
-  Accuracy: <!-- Accuracy -->
-  Characters: <!-- Correct/Incorrect -->
-
-  Go Again
-  
-  <!-- Test Complete End -->
-
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </footer>
-</body>
+    <footer></footer>
+    <script src="script.js"></script>
+  </body>
 </html>
