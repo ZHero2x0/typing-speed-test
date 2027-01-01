@@ -97,12 +97,12 @@ nav {
     padding-inline-end: 20px;
 }
 
-.stats,
+.test-stats,
 .pb-wpm {
     color: var(--neutral-0);
 }
 
-.stats {
+.test-stats {
     font-weight: 600;
     font-size: 20px;
 }
@@ -235,7 +235,7 @@ main {
     background-color: var(--neutral-500);
 }
 
-#restart-icon.spin {
+.spin {
     animation: spin 0.5s ease-in-out 1;
 }
 
@@ -246,4 +246,71 @@ main {
     to {
         transform: rotate(-360deg);
     }
+}
+
+.complete-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#result-icon {
+    box-shadow: 
+    0 0 0 14px #234930,
+    0 0 0 28px #18261C;
+    border-radius: 50%;
+    margin-block-end: 40px; 
+}
+
+#result-header {
+    color: var(--neutral-0);
+    margin-block-end: 10px;
+}
+
+.result-stats {
+    margin: 50px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.result-stats div {
+    border: 2px solid var(--neutral-800);
+    border-radius: 10px;
+    padding: 15px;
+    width: 130px;
+    height: fit-content;
+}
+
+.r-stats {
+    display: block;
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--neutral-0);
+    padding-block-start: 5px;
+}
+
+.r-restart-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px;
+    gap: 8px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    color: var(--neutral-900);
+    background-color: var(--neutral-0);
+    margin: auto;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+svg {
+    width: 20px;
+    height: 20px;
+    fill: var(--neutral-900);
 }

@@ -4,6 +4,8 @@ const restart = document.getElementById('restart');
 const testText = document.getElementById('test-text');
 const restartBtn = document.getElementById('restart-btn');
 const restartIcon = document.getElementById('restart-icon');
+const r_restartBtn = document.getElementById('r-restart-btn');
+const r_restartIcon = document.getElementById('r-restart-icon');
 
 testText.classList.add('locked');
 
@@ -22,5 +24,13 @@ restartBtn.addEventListener('click', () => {
 
   setTimeout(() => {
     restartIcon.classList.add('spin');
+  }, 100);
+});
+
+r_restartBtn.addEventListener('click', () => {
+  r_restartIcon.classList.remove('spin');
+
+  setTimeout(() => {
+    r_restartIcon.classList.add('spin');
   }, 100);
 });
