@@ -47,9 +47,15 @@
           <div id="difficulty">
             <p>
               Difficulty:&nbsp;&nbsp;
-              <button type="button" id="easy" class="preference-btn">Easy</button>
-              <button type="button" id="medium" class="preference-btn">Medium</button>
-              <button type="button" id="hard" class="preference-btn">Hard</button>
+              <button type="button" data-difficulty="easy" id="easy" class="preference-btn">
+                Easy
+              </button>
+              <button type="button" data-difficulty="medium" id="medium" class="preference-btn">
+                Medium
+              </button>
+              <button type="button" data-difficulty="hard" id="hard" class="preference-btn">
+                Hard
+              </button>
             </p>
           </div>
           <div id="mode">
@@ -63,33 +69,28 @@
       </nav>
       <hr />
       <main>
-        <div class="test-text">
-          <p id="test-text">
-            The archaeological expedition unearthed artifacts that complicated prevailing theories
-            about Bronze Age trade networks. Obsidian from Anatolia, lapis lazuli from Afghanistan,
-            and amber from the Baltic—all discovered in a single Mycenaean tomb—suggested commercial
-            connections far more extensive than previously hypothesized. \"We've underestimated
-            ancient peoples' navigational capabilities and their appetite for luxury goods,\" the
-            lead researcher observed. \"Globalization isn't as modern as we assume.
-          </p>
-          <input type="text" id="hidden-input" class="hidden-input" autocomplete="off" />
-        </div>
+        <div class="test-state">
+          <div class="test-text">
+            <p id="test-text"></p>
+            <input type="text" id="hidden-input" class="hidden-input" autocomplete="off" />
+          </div>
 
-        <div class="null-state" id="null-state">
-          <button type="button" id="start-btn" class="start-btn">Start Typing Test</button>
-          <p>Or click the text and start typing</p>
-        </div>
+          <div class="null-state" id="null-state">
+            <button type="button" id="start-btn" class="start-btn">Start Typing Test</button>
+            <p>Or click the text and start typing</p>
+          </div>
 
-        <div class="restart" id="restart" hidden>
-          <hr id="hr2" />
-          <button type="button" id="restart-btn" class="restart-btn">
-            Restart Test
-            <img
-              src="./assets/images/icon-restart.svg"
-              alt=""
-              class="restart-icon"
-              id="restart-icon" />
-          </button>
+          <div class="restart" id="restart" hidden>
+            <hr id="hr2" />
+            <button type="button" id="restart-btn" class="restart-btn">
+              Restart Test
+              <img
+                src="./assets/images/icon-restart.svg"
+                alt=""
+                class="restart-icon"
+                id="restart-icon" />
+            </button>
+          </div>
         </div>
 
         <div class="complete-state" id="complete-state" hidden>

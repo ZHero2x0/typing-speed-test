@@ -92,6 +92,12 @@ nav {
 }
 
 #wpm,
+#accuracy,
+#time {
+    display: inline-block;
+}
+
+#wpm,
 #accuracy {
     border-right: 1px solid var(--neutral-800);
     padding-inline-end: 20px;
@@ -161,6 +167,7 @@ main {
     font-size: 38px;
     opacity: 1;
     transition: opacity 0.3s ease, filter 0.7s ease;
+    white-space: pre-wrap;
 }
 
 .hidden-input {
@@ -178,9 +185,8 @@ main {
 .null-state {
     width: fit-content;
     height: fit-content;
-    margin: auto;
     position: absolute;
-    inset: 0;
+    inset: 40%;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -336,8 +342,27 @@ svg {
 
 .incorrect {
     color: var(--red-500);
+    text-decoration: underline;
+    text-underline-offset: 10px;
 }
 
 #time.active {
     color: var(--yellow-400);
+}
+
+.is-clicked {
+    border: 1px solid var(--blue-600);
+    color: var(--blue-600);
+}
+
+.current {
+    background-color: rgba(225, 225, 225, 0.3);
+    border-radius: 3px;
+    animation: cursorBlink 1.5s steps(10, start) infinite;
+}
+
+@keyframes cursorBlink {
+    50% {
+        background-color: transparent;
+    }
 }
