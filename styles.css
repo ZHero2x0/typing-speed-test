@@ -163,6 +163,12 @@ main {
     transition: opacity 0.3s ease, filter 0.7s ease;
 }
 
+.hidden-input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
 #test-text.locked {
     filter: blur(5px);
     user-select: none;
@@ -170,6 +176,9 @@ main {
 }
 
 .null-state {
+    width: fit-content;
+    height: fit-content;
+    margin: auto;
     position: absolute;
     inset: 0;
     display: flex;
@@ -177,7 +186,6 @@ main {
     align-items: center;
     justify-content: center;
     gap: 10px;
-    background: 0 0 0 0.2;
     border: none;
 }
 
@@ -185,7 +193,7 @@ main {
     color: var(--neutral-0);
 }
 
-.null-state.open {
+.null-state.hidden {
     display: none;
 }
 
@@ -255,10 +263,13 @@ main {
     justify-content: center;
 }
 
-#result-icon {
+.result-icon {
     box-shadow: 
     0 0 0 14px #234930,
     0 0 0 28px #18261C;
+}
+
+#result-icon {
     border-radius: 50%;
     margin-block-end: 40px; 
 }
@@ -309,8 +320,24 @@ main {
     cursor: pointer;
 }
 
+.r-restart-btn:hover {
+    background-color: var(--green-500);
+}
+
 svg {
     width: 20px;
     height: 20px;
     fill: var(--neutral-900);
+}
+
+.correct {
+    color: var(--green-500);
+}
+
+.incorrect {
+    color: var(--red-500);
+}
+
+#time.active {
+    color: var(--yellow-400);
 }
